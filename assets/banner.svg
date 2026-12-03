@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Ayush Gawai. I build data, AI and robotics systems people can trust.">
+  <style>
+    .t { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1F2329; }
+    .h { font-family: "Comic Sans MS", "Segoe Print", "Bradley Hand", cursive; }
+    .ink { fill: none; stroke: #1F2329; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+    .lane { fill: none; stroke: #8C929B; stroke-width: 3; stroke-dasharray: 14 14; animation: lane 1.2s linear infinite; }
+    @keyframes lane { to { stroke-dashoffset: -28; } }
+    .det { fill: none; stroke: #2346B0; stroke-width: 2; stroke-dasharray: 6 4; opacity: 0; animation: det 6s infinite; }
+    .d2 { animation-delay: .25s; } .d3 { animation-delay: .5s; }
+    @keyframes det { 0%, 12% { opacity: 0; } 18%, 44% { opacity: 1; } 52%, 100% { opacity: 0; } }
+    .miss { opacity: 0; animation: miss 6s infinite; }
+    @keyframes miss { 0%, 46% { opacity: 0; } 52%, 92% { opacity: 1; } 100% { opacity: 0; } }
+    .tile { fill: rgba(35,70,176,.06); stroke: #2346B0; stroke-width: 1.4; stroke-dasharray: 5 5; opacity: 0; animation: tile 6s infinite; }
+    .tile2 { animation-delay: .35s; } .tile3 { animation-delay: .7s; }
+    @keyframes tile { 0% { opacity: 0; } 4%, 12% { opacity: 1; } 18%, 100% { opacity: 0; } }
+    .ok { opacity: 0; animation: ok 6s infinite; }
+    @keyframes ok { 0%, 70% { opacity: 0; } 76%, 94% { opacity: 1; } 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .lane, .det, .miss, .tile, .ok { animation: none; } .miss, .ok { opacity: 1; } }
+  </style>
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#C9D6EA" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1200" height="320" rx="14" fill="#F7F4EC"/>
+  <rect width="1200" height="320" rx="14" fill="url(#g)" opacity=".7"/>
+  <path d="M84 0V320" stroke="#E7A9A0" stroke-width="2"/>
+
+  <rect x="112" y="92" width="404" height="30" fill="#FFE27A" opacity=".85" transform="rotate(-1.2 300 107)"/>
+  <text class="t" x="116" y="112" font-size="64" font-weight="800" letter-spacing="-1.5">Ayush Gawai</text>
+  <text class="t h" x="118" y="56" font-size="22" fill="#2346B0" style="fill:#2346B0">field notebook · data, AI and robotics</text>
+  <text class="t" x="118" y="168" font-size="26" font-weight="600">I build data, AI and robotics systems people can trust.</text>
+  <text class="t" x="118" y="212" font-size="18" style="fill:#4A5059">Perception at Zoox, summer 2026  ·  M.S. Applied Data Science, San José State</text>
+  <text class="t" x="118" y="240" font-size="18" style="fill:#4A5059">3 peer-reviewed papers in 2026  ·  real robot arms  ·  4 years of data platforms</text>
+  <text class="t h" x="118" y="288" font-size="20" style="fill:#D2412F">STEM OPT · open to full-time roles from May 2027</text>
+
+  <!-- the camera frame: tiles sweep, detectors box a person nobody labeled, it gets flagged -->
+  <g transform="translate(790 46)">
+    <rect x="0" y="0" width="360" height="220" rx="6" fill="#FFFFFF" stroke="#1F2329" stroke-width="2.4"/>
+    <path d="M0 116 H360" stroke="#B9BFC6" stroke-width="1.4"/>
+    <path d="M18 116 V74 H64 V116 M72 116 V52 H112 V116 M262 116 V60 H306 V116 M312 116 V82 H344 V116" fill="none" stroke="#B9BFC6" stroke-width="1.4"/>
+    <path class="ink" d="M108 220 L172 116 M252 220 L188 116"/>
+    <path class="lane" d="M180 220 V118"/>
+    <path class="ink" d="M14 206 L16 186 Q18 176 30 174 L46 160 Q52 156 64 156 L86 156 Q96 157 102 168 L108 176 Q114 180 114 190 L114 206 Z" fill="#E7E2D4"/>
+    <circle class="ink" cx="38" cy="206" r="9" fill="#E7E2D4"/><circle class="ink" cx="92" cy="206" r="9" fill="#E7E2D4"/>
+    <g class="ink"><circle cx="232" cy="146" r="6.5" fill="#fff"/><path d="M227 154 Q225 170 227 182 L237 182 Q239 168 237 154 Z" fill="#fff"/><path d="M229 182 L226 206 M235 182 L239 206 M227 158 L221 176 M237 158 L243 174"/></g>
+    <rect x="219" y="134" width="26" height="76" rx="2" fill="none" stroke="#2E7D5B" stroke-width="2.6"/>
+    <g class="ink"><circle cx="318" cy="144" r="6.5" fill="#fff"/><path d="M313 152 Q311 168 313 180 L323 180 Q325 166 323 152 Z" fill="#fff"/><path d="M315 180 L312 206 M321 180 L325 206 M313 156 L307 174 M323 156 L331 170"/></g>
+    <rect class="tile" x="4" y="4" width="132" height="212"/><rect class="tile tile2" x="114" y="4" width="132" height="212"/><rect class="tile tile3" x="224" y="4" width="132" height="212"/>
+    <rect class="det" x="303" y="130" width="30" height="80"/><rect class="det d2" x="306" y="133" width="25" height="76"/><rect class="det d3" x="301" y="134" width="33" height="73"/>
+    <g class="miss">
+      <rect x="302" y="131" width="32" height="80" rx="2" fill="rgba(210,65,47,.08)" stroke="#D2412F" stroke-width="3"/>
+      <rect x="248" y="104" width="106" height="20" rx="2" fill="#D2412F"/>
+      <text class="t" x="301" y="118" font-size="12" font-weight="700" text-anchor="middle" style="fill:#fff">MISSING · PERSON</text>
+    </g>
+    <text class="t h ok" x="180" y="250" font-size="18" text-anchor="middle" style="fill:#2E7D5B">found it, queued it, certified the batch</text>
+  </g>
+</svg>
