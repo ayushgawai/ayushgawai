@@ -98,10 +98,10 @@ Every one of these has a page with a demo or a moving sketch on the [portfolio](
 ## Snapshots
 
 <p>
-  <a href="https://ayushgawai.github.io/media.html"><img src="assets/photo-rsca.jpg" height="170" alt="Brain Body Connect at SJSU RSCA, 2026"></a>
-  <a href="https://ayushgawai.github.io/media.html"><img src="assets/photo-zoox.jpg" height="170" alt="Zoox, summer 2026"></a>
-  <a href="https://ayushgawai.github.io/project/labelloop.html"><img src="assets/photo-labelloop.jpg" height="170" alt="X Square Robot hackathon, 2026"></a>
-  <a href="https://ayushgawai.github.io/media.html"><img src="assets/photo-treehacks.jpg" height="170" alt="TreeHacks 2026"></a>
+  <a href="https://ayushgawai.github.io/media.html"><img src="assets/photo-rsca.jpg" height="148" alt="Brain Body Connect at SJSU RSCA, 2026"></a>
+  <a href="https://ayushgawai.github.io/media.html"><img src="assets/photo-zoox.jpg" height="148" alt="Zoox, summer 2026"></a>
+  <a href="https://ayushgawai.github.io/project/labelloop.html"><img src="assets/photo-labelloop.jpg" height="148" alt="X Square Robot hackathon, 2026"></a>
+  <a href="https://ayushgawai.github.io/media.html"><img src="assets/photo-treehacks.jpg" height="148" alt="TreeHacks 2026"></a>
 </p>
 
 ## Toolbox
